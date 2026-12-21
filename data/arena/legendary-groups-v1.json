@@ -2421,7 +2421,6 @@
     "EDR_258": ["CATA_479", "FIR_961", "JAIL_330"],
     "JAIL_882": ["CORE_BRM_013", "FIR_909", "CORE_DS1_185"],
     "CATA_458": ["CATA_485", "TIME_855", "CORE_CS2_032"],
-    "EDR_430": ["TLC_245", "TIME_059", "EDR_492"],
     "TIME_861": ["TLC_364", "CATA_978", "DINO_409"],
     "CAP_806": ["CAP_800", "CAP_803", "TLC_818"],
     "CORE_BT_187": ["CS3_020", "TLC_903", "EDR_842"],
