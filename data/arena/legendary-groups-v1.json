@@ -215,7 +215,7 @@
     {
       "legendary": "CATA_570",
       "hero": "HERO_02",
-      "theme": "Big Draw Engine",
+      "theme": "Draw Engine",
       "cards": [
         "CORE_GIL_531",
         "JAIL_802",
@@ -276,9 +276,7 @@
         "FIR_778"
       ],
       "synergy": {
-        "races": [
-          "DRAGON"
-        ],
+        "races": [],
         "keywords": [],
         "cardType": "ANY",
         "curve": "control"
@@ -1320,9 +1318,9 @@
       "hero": "HERO_08",
       "theme": "Token Turnover",
       "cards": [
-        "EDR_852",
-        "EDR_871",
-        "EDR_519"
+        "TLC_245",
+        "TIME_059",
+        "EDR_492"
       ],
       "synergy": {
         "races": [],
@@ -1592,11 +1590,9 @@
       "synergy": {
         "races": [
           "DEMON",
-          "BEAST"
         ],
         "keywords": [
           "Charge",
-          "Kindred",
           "Rush"
         ],
         "cardType": "ANY",
@@ -2198,9 +2194,10 @@
         "EDR_486"
       ],
       "synergy": {
-        "races": [],
+        "races": [
+          "DRAGON"
+        ],
         "keywords": [
-          "Taunt",
           "Lifesteal"
         ],
         "cardType": "MINION",
@@ -2259,7 +2256,8 @@
       ],
       "synergy": {
         "races": [
-          "ELEMENTAL"
+          "ELEMENTAL",
+          "DRAGON"
         ],
         "keywords": [
           "Deathrattle",
@@ -2299,11 +2297,7 @@
       ],
       "synergy": {
         "races": [],
-        "keywords": [
-          "Divine Shield",
-          "Lifesteal",
-          "Windfury"
-        ],
+        "keywords": [],
         "cardType": "MINION",
         "curve": "midrange"
       }
