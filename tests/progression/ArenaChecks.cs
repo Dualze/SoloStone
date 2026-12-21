@@ -134,17 +134,17 @@ internal static class ArenaChecks
         var rules = DraftRules.For(ArenaMode.Regular);
         var replacements = new (string Leader, string[] Cards)[] {
             ("TIME_064", new[] { "TIME_100" }),                         // Double the end-of-turn hand buff.
-            ("EDR_031", new[] { "CATA_476", "TIME_014", "EDR_453" }), // Expensive plays from the deck.
+            ("EDR_031", new[] { "FIR_923", "EDR_230", "FIR_778" }),   // Reworked package.
             ("EDR_259", new[] { "CORE_TSC_076", "EDR_255", "DINO_424" }), // Repeat high-impact spells.
             ("EDR_844", new[] { "CATA_476", "CORE_LOOT_137" }),        // Cheaper late-game Dragons.
-            ("JAIL_850", new[] { "TLC_245", "TLC_246", "TIME_056" }),  // Shield, Lifesteal and Windfury scale with stats.
+            ("JAIL_850", new[] { "CATA_556", "TLC_603", "CATA_210" }), // Reworked package.
             ("CATA_139", new[] { "CORE_EX1_160" }),                    // Buff all four legs.
-            ("CATA_570", new[] { "TLC_829" }),                         // Draw and discount expensive removal.
+            ("CATA_570", new[] { "CORE_GIL_531", "JAIL_802", "JAIL_806" }), // Reworked package.
             ("FIR_907", new[] { "CATA_130" }),                         // Spend the last crystal again after refreshing mana.
             ("CORE_EX1_323", new[] { "JAIL_399" }),                    // Defensive Demon for the Infernal package.
             ("EDR_421", new[] { "DINO_137" }),                         // Discount Omen or Felbat in hand.
-            ("CATA_470", new[] { "EDR_102" }),                         // Supply Dark Gift for Matriarch.
-            ("TLC_102", new[] { "TLC_829" }),                          // Double the Kindred stat gain.
+            ("CATA_470", new[] { "CATA_469", "CATA_464" }),            // Chromatic Broodmother and Blackwing Experiment.
+            ("TLC_102", new[] { "TLC_454" }),                          // Scalehide Kodo.
         };
         var failures = new List<string>();
         foreach (var (leader, cards) in replacements)
