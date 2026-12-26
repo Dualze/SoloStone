@@ -160,9 +160,9 @@ internal static class ArenaChecks
         Check(!rules.MatchesStaticPackage("TIME_064", "HERO_01", new[] { "CATA_185", "TIME_100", "CATA_897" }),
             "#689 saved packages must match a complete shipped group");
         Check(rules.MatchesStaticPackage("CATA_570", "HERO_02", new[] { "CORE_AV_107", "TIME_014", "TLC_829" }),
-            "#721 retired v0.6.0 package for CATA_570 still validates");
+            "#721 retired v0.8.1 package for CATA_570 still validates");
         Check(rules.MatchesStaticPackage("EDR_031", "HERO_02", new[] { "CATA_476", "TIME_014", "EDR_453" }),
-            "#721 retired v0.6.0 package for EDR_031 still validates");
+            "#721 retired v0.8.1 package for EDR_031 still validates");
     }
 
     private static void RetireAfterPackage(string root)
