@@ -159,6 +159,10 @@ internal static class ArenaChecks
             "#689 a saved Deios package still validates after the draft group changes");
         Check(!rules.MatchesStaticPackage("TIME_064", "HERO_01", new[] { "CATA_185", "TIME_100", "CATA_897" }),
             "#689 saved packages must match a complete shipped group");
+        Check(rules.MatchesStaticPackage("CATA_570", "HERO_02", new[] { "CORE_AV_107", "TIME_014", "TLC_829" }),
+            "#721 retired v0.6.0 package for CATA_570 still validates");
+        Check(rules.MatchesStaticPackage("EDR_031", "HERO_02", new[] { "CATA_476", "TIME_014", "EDR_453" }),
+            "#721 retired v0.6.0 package for EDR_031 still validates");
     }
 
     private static void RetireAfterPackage(string root)
@@ -854,7 +858,7 @@ internal static class ArenaChecks
     {
         using var table = typeof(DraftRules).Assembly.GetManifestResourceStream("SoloStone.Arena.legendary-groups-v1.json");
         Check(Convert.ToHexString(System.Security.Cryptography.SHA256.HashData(table)) ==
-            "95ADC70B5DECE92FD1F81B5F995EAF8A02ECA6B860B82727C63C60137362C698", "pin the current curated table and v2 replacements");
+            "77E691A4243020F68ACDD3AF1692BB5270A52C08C3BDBB49AA13ED15CB88E28D", "pin the current curated table and v2 replacements");
         // Captured from 2eb0433a. This seed offers the v2 Druid leader that v3 replaced with Restore the Wild.
         const int seed = 21;
         const string hero = "HERO_06", leader = "TLC_257";

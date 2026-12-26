@@ -1589,7 +1589,7 @@
       ],
       "synergy": {
         "races": [
-          "DEMON",
+          "DEMON"
         ],
         "keywords": [
           "Charge",
@@ -2428,6 +2428,14 @@
     "EDR_846": ["TIME_003", "CORE_LOOT_137", "EDR_486"],
     "FIR_959": ["FIR_929", "TLC_249", "CORE_UNG_084"],
     "JAIL_407": ["CAP_407", "CORE_REV_308", "CORE_CS2_188"]
+  },
+  "retiredPackages": {
+    "CATA_570": [["CORE_AV_107", "TIME_014", "TLC_829"]],
+    "EDR_031": [["CATA_476", "TIME_014", "EDR_453"]],
+    "CATA_139": [["TLC_233", "CORE_EX1_160", "CORE_CS2_009"]],
+    "CATA_470": [["EDR_102", "FIR_901", "EDR_572"]],
+    "JAIL_850": [["TLC_245", "TLC_246", "TIME_056"]],
+    "TLC_102": [["TLC_251", "TLC_829", "DINO_435"]]
   },
   "v2Replacements": {
     "TLC_229": {
